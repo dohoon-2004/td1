@@ -1,0 +1,10 @@
+^C:\USERS\MSI\DESKTOP\FBAQUANT_TD\0202_CP\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/MSI/Desktop/fbaquant_td/0202_cp -BC:/Users/MSI/Desktop/fbaquant_td/0202_cp/build_0202 --check-stamp-file C:/Users/MSI/Desktop/fbaquant_td/0202_cp/build_0202/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

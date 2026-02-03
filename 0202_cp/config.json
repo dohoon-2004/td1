@@ -1,0 +1,7 @@
+{
+  "questdb": { "host": "127.0.0.1", "port": 9009, "table": "l2" },
+  "pipeline": { "run_seconds": 60, "depth": 20, "store_snapshots_in_db": false },
+  "exchanges": ["binance", "bybit", "okx", "bitget", "htx", "coinbase"],
+  "bases": ["BTC", "ETH", "XRP", "SOL", "DOGE"],
+  "quotes": ["USDT", "USDC"]
+}

@@ -1,0 +1,10 @@
+^C:\USERS\MSI\DESKTOP\FBAQUANT_TD\0202_CP\BUILD_0202\CMAKEFILES\5D57E6AC1D69B4AC91FB6E94CCD85D41\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/MSI/Desktop/fbaquant_td/0202_cp -BC:/Users/MSI/Desktop/fbaquant_td/0202_cp/build_0202 --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/MSI/Desktop/fbaquant_td/0202_cp/build_0202/orderbook_cpp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

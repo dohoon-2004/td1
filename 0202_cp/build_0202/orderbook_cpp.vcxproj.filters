@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\MSI\Desktop\fbaquant_td\0202_cp\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\MSI\Desktop\fbaquant_td\0202_cp\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="C:\Users\MSI\Desktop\fbaquant_td\vcpkg\installed\x64-windows\share\boost-1.90.0\assert\boost_assert.natvis" />
+    <Natvis Include="C:\Users\MSI\Desktop\fbaquant_td\vcpkg\installed\x64-windows\share\nlohmann_json\nlohmann_json.natvis" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{3C29C844-E842-3788-BC83-7125F500EDD2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
